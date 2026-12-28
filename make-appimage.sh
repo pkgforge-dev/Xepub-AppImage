@@ -6,7 +6,7 @@ export ARCH
 export OUTPATH=./dist
 export ADD_HOOKS="self-updater.hook"
 export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
-export DESKTOP=/usr/share/applications/xepub.desktop
+export DESKTOP=/usr/share/applications/org.x.Xepub.desktop
 export ICON=/usr/share/icons/hicolor/scalable/apps/xepub.svg
 export DEPLOY_PYTHON=1
 export APPNAME=Xepub
